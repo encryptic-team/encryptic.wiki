@@ -35,7 +35,7 @@ Formatting works the same way. In writing for the web, we need to open a menu to
 
 Consider how many links appear in many web articles. A lot. Now consider, instead of having to go through the process of highlighting the language, opening a menu, and pasting in a URL, you could just type through it. With Markdown, you can.
 
-Take Encryptic for example. All I had to do to make that link was type the word in brackets and the link in parenthesis:
+Take [Encryptic](https://app.encryptic.org/) for example. All I had to do to make that link was type the word in brackets and the link in parenthesis:
 
 ```[Encryptic](https://app.encryptic.org/)```
 
