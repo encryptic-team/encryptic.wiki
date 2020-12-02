@@ -4,7 +4,7 @@ Everyone seems to need a website these days. You may want to start a blog about 
 
 Having your own website grants you credibility. You have your own site. You are a serious person about serious business. You can be googled.
 
-Encryptic uses a syntax called Markdown. For our purposes, think of syntax as punctuation. Markdown appears in your normally written sentences just like a question mark. When writing for the internet, it is so much simpler to learn Markdown than, say, HTML.
+Encryptic uses a syntax called Markdown. For our purposes, think of syntax as punctuation. Markdown appears in your normally written sentences just like a question mark. When writing for the internet, it is so much simpler to learn Markdown than, say, HTML. You really just need one easy [cheat sheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf).
 
 Alternatives to Markdown are languages more than syntax. In other words, learning Markdown is like finally learning how to use a comma. Learning HTML is like learning Latin.
 
