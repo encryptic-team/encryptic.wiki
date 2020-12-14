@@ -1,6 +1,6 @@
 Why use Markdown? (for non-computer folk)
 
-Everyone seems to need a website these days. You may want to start a blog about your passion for home brewing. Perhaps you want to start a podcast. Or maybe you are a professional contract worker and want potential clients to be able to see your work. Who doesn't need a website these days?
+Everyone seems to need a website. You may want to start a blog about your passion for home brewing. Perhaps you want to start a podcast. Or maybe you are a professional contract worker and want potential clients to be able to see your work. Who doesn't need a website these days?
 
 Having your own website grants you credibility. You have your own site. You are a serious person about serious business. You can be googled.
 
